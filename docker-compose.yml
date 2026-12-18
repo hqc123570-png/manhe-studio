@@ -1,0 +1,16 @@
+services:
+  manhe:
+    build: .
+    image: manhe-studio:latest
+    container_name: manhe-studio
+    init: true
+    ports:
+      - "${MANHE_PORT:-8000}:8000"
+    environment:
+      MANHE_SECRET_KEY: "${MANHE_SECRET_KEY:-}"
+    volumes:
+      - manhe_data:/app/data
+    restart: unless-stopped
+
+volumes:
+  manhe_data:

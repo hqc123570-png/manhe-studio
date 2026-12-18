@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / 前端
+frontend/node_modules/
+frontend/tsconfig.tsbuildinfo
+frontend/dist/
+
+# 运行期数据（数据库、密钥、上传文件、生成的成片与分镜）
+data/
+*.db
+*.db-wal
+*.db-shm
+.secret.key
+.env
+
+# 日志与系统文件
+*.log
+.DS_Store
+Thumbs.db
