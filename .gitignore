@@ -1,25 +1,19 @@
-# Python
-__pycache__/
-*.py[cod]
-*.egg-info/
-.venv/
-venv/
-.pytest_cache/
-.mypy_cache/
-.ruff_cache/
+# Android / 构建产物
+build/
+*.apk
+*.aab
+*.jks
+*.keystore
 
-# Node / 前端
-frontend/node_modules/
-frontend/tsconfig.tsbuildinfo
-frontend/dist/
-
-# 运行期数据（数据库、密钥、上传文件、生成的成片与分镜）
-data/
-*.db
-*.db-wal
-*.db-shm
-.secret.key
+# 密钥与运行数据
 .env
+*.secret
+.secret.key
+data/
+
+# 离线模型权重不进入 Git 历史
+assets/offline/
+**/assets/offline/
 
 # 日志与系统文件
 *.log
